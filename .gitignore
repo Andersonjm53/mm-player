@@ -1,0 +1,12 @@
+*.log
+*.pid
+*.session
+__pycache__/
+*.py[cod]
+.env
+config.env
+backups/
+cache/
+.DS_Store
+.vscode/
+.idea/
